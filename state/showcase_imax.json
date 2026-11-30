@@ -48,16 +48,6 @@
   }
  },
  "funciones": {
-  "574675": {
-   "cinema": 18,
-   "fecha": "2026-11-30",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:30",
-   "pelicula": "Las nuevas desventuras de Cliff Booth",
-   "pelicula_id": "6323",
-   "show": "87740A",
-   "trasnoche": false
-  },
   "574676": {
    "cinema": 18,
    "fecha": "2026-12-01",
@@ -73,16 +63,6 @@
    "fecha": "2026-12-02",
    "formato": "IMAX-Subtitulado",
    "hora": "19:30",
-   "pelicula": "Las nuevas desventuras de Cliff Booth",
-   "pelicula_id": "6323",
-   "show": "87740A",
-   "trasnoche": false
-  },
-  "574715": {
-   "cinema": 18,
-   "fecha": "2026-11-30",
-   "formato": "IMAX-Subtitulado",
-   "hora": "16:30",
    "pelicula": "Las nuevas desventuras de Cliff Booth",
    "pelicula_id": "6323",
    "show": "87740A",
@@ -467,6 +447,206 @@
    "pelicula_id": "6363",
    "show": "87775A",
    "trasnoche": false
+  },
+  "575723": {
+   "cinema": 18,
+   "fecha": "2026-12-03",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:40",
+   "pelicula": "Las nuevas desventuras de Cliff Booth",
+   "pelicula_id": "6323",
+   "show": "87740A",
+   "trasnoche": false
+  },
+  "575724": {
+   "cinema": 18,
+   "fecha": "2026-12-05",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:40",
+   "pelicula": "Las nuevas desventuras de Cliff Booth",
+   "pelicula_id": "6323",
+   "show": "87740A",
+   "trasnoche": false
+  },
+  "575725": {
+   "cinema": 18,
+   "fecha": "2026-12-08",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:40",
+   "pelicula": "Las nuevas desventuras de Cliff Booth",
+   "pelicula_id": "6323",
+   "show": "87740A",
+   "trasnoche": false
+  },
+  "575726": {
+   "cinema": 18,
+   "fecha": "2026-12-06",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Las nuevas desventuras de Cliff Booth",
+   "pelicula_id": "6323",
+   "show": "87740A",
+   "trasnoche": false
+  },
+  "575727": {
+   "cinema": 18,
+   "fecha": "2026-12-07",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Las nuevas desventuras de Cliff Booth",
+   "pelicula_id": "6323",
+   "show": "87740A",
+   "trasnoche": false
+  },
+  "575728": {
+   "cinema": 18,
+   "fecha": "2026-12-04",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Las nuevas desventuras de Cliff Booth",
+   "pelicula_id": "6323",
+   "show": "87740A",
+   "trasnoche": false
+  },
+  "575731": {
+   "cinema": 18,
+   "fecha": "2026-12-03",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:15",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575732": {
+   "cinema": 18,
+   "fecha": "2026-12-03",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575733": {
+   "cinema": 18,
+   "fecha": "2026-12-05",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:15",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575734": {
+   "cinema": 18,
+   "fecha": "2026-12-05",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575735": {
+   "cinema": 18,
+   "fecha": "2026-12-08",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:15",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575736": {
+   "cinema": 18,
+   "fecha": "2026-12-08",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575737": {
+   "cinema": 18,
+   "fecha": "2026-12-04",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:55",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575738": {
+   "cinema": 18,
+   "fecha": "2026-12-04",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:15",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575739": {
+   "cinema": 18,
+   "fecha": "2026-12-06",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:55",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575740": {
+   "cinema": 18,
+   "fecha": "2026-12-06",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:15",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575741": {
+   "cinema": 18,
+   "fecha": "2026-12-07",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:55",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575742": {
+   "cinema": 18,
+   "fecha": "2026-12-07",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:15",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575743": {
+   "cinema": 18,
+   "fecha": "2026-12-09",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:50",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "575744": {
+   "cinema": 18,
+   "fecha": "2026-12-09",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Las nuevas desventuras de Cliff Booth",
+   "pelicula_id": "6323",
+   "show": "87740A",
+   "trasnoche": false
   }
  },
  "peliculas": {
@@ -475,6 +655,12 @@
    "poster": "https://static.voyalcine.net/Uploads/i6079b.jpg",
    "titulo": "Duna: parte tres",
    "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250"
+  },
+  "6291": {
+   "estado": "En cartelera",
+   "poster": "https://static.voyalcine.net/Uploads/i6291.jpg",
+   "titulo": "Los Juegos del Hambre: amanecer en la cosecha",
+   "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250"
   },
   "6323": {
    "estado": "En cartelera",
