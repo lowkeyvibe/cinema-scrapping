@@ -48,16 +48,6 @@
   }
  },
  "funciones": {
-  "574674": {
-   "cinema": 18,
-   "fecha": "2026-11-29",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:30",
-   "pelicula": "Las nuevas desventuras de Cliff Booth",
-   "pelicula_id": "6323",
-   "show": "87740A",
-   "trasnoche": false
-  },
   "574675": {
    "cinema": 18,
    "fecha": "2026-11-30",
@@ -83,16 +73,6 @@
    "fecha": "2026-12-02",
    "formato": "IMAX-Subtitulado",
    "hora": "19:30",
-   "pelicula": "Las nuevas desventuras de Cliff Booth",
-   "pelicula_id": "6323",
-   "show": "87740A",
-   "trasnoche": false
-  },
-  "574713": {
-   "cinema": 18,
-   "fecha": "2026-11-29",
-   "formato": "IMAX-Subtitulado",
-   "hora": "16:30",
    "pelicula": "Las nuevas desventuras de Cliff Booth",
    "pelicula_id": "6323",
    "show": "87740A",
