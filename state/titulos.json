@@ -93,7 +93,7 @@
   "es": "DUNA (2021)",
   "id": null,
   "poster": null,
-  "t": 1795841768
+  "t": 1796123511
  },
  "duna: parte dos": {
   "detalles": {
@@ -113,7 +113,7 @@
   "es": "DUNA: PARTE DOS (2024)",
   "id": null,
   "poster": null,
-  "t": 1795841768
+  "t": 1796123511
  },
  "duna: parte tres": {
   "detalles": {
@@ -213,11 +213,11 @@
   "t": 1795037827
  },
  "la navidad de la familia garcía": {
-  "en": null,
+  "en": "The García Family Christmas",
   "es": "LA NAVIDAD DE LA FAMILIA GARCÍA",
-  "id": null,
-  "poster": null,
-  "t": 1795822640
+  "id": 1856547,
+  "poster": "https://image.tmdb.org/t/p/w780/dexEqcb9bviMLwhlMl1dRIh7sUY.jpg",
+  "t": 1796123510
  },
  "la nueva focker": {
   "detalles": {
@@ -311,7 +311,7 @@
   "es": "ONE PIECE: DOBLE AVENTURA",
   "id": null,
   "poster": null,
-  "t": 1795841768
+  "t": 1796123511
  },
  "perfume": {
   "en": "Perfume",
