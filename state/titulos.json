@@ -178,6 +178,12 @@
   "t": 1795555808
  },
  "hermanados": {
+  "detalles": {
+   "duracion": 96,
+   "fondo": null,
+   "t": 1796201904,
+   "trailer": null
+  },
   "en": "Twinned",
   "es": "HERMANADOS",
   "id": 1367749,
@@ -240,6 +246,12 @@
   "t": 1795822639
  },
  "la psicópata": {
+  "detalles": {
+   "duracion": 102,
+   "fondo": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+   "t": 1796201903,
+   "trailer": "https://www.youtube.com/watch?v=sDiFol_2j2I"
+  },
   "en": "Victorian Psycho",
   "es": "LA PSICÓPATA",
   "id": 1379486,
@@ -321,6 +333,12 @@
   "t": 1795056443
  },
  "puedes verlo todo": {
+  "detalles": {
+   "duracion": 175,
+   "fondo": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "t": 1796201903,
+   "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U"
+  },
   "en": "You Can See Everything",
   "es": "PUEDES VERLO TODO",
   "id": 1765072,
@@ -432,6 +450,12 @@
   "t": 1795948992
  },
  "shaun, el cordero: el monstruo de mossy bottom": {
+  "detalles": {
+   "duracion": 81,
+   "fondo": "https://image.tmdb.org/t/p/w1280/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+   "t": 1796201904,
+   "trailer": "https://www.youtube.com/watch?v=daZMq0AyOMc"
+  },
   "en": "Shaun the Sheep: The Beast of Mossy Bottom",
   "es": "SHAUN, EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
   "id": 1477104,
@@ -492,6 +516,12 @@
   "t": 1795085260
  },
  "¡behemoth!": {
+  "detalles": {
+   "duracion": 127,
+   "fondo": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+   "t": 1796201903,
+   "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E"
+  },
   "en": "Behemoth!",
   "es": "¡BEHEMOTH!",
   "id": 1452168,
