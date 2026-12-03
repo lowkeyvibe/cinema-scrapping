@@ -181,7 +181,7 @@
   "detalles": {
    "duracion": 96,
    "fondo": null,
-   "t": 1796201904,
+   "t": 1796295587,
    "trailer": null
   },
   "en": "Twinned",
@@ -391,7 +391,7 @@
   "es": "SERET 2026 A BURNING MAN",
   "id": null,
   "poster": null,
-  "t": 1795948992
+  "t": 1796295587
  },
  "seret 2026 a letter to david sub": {
   "en": null,
@@ -405,28 +405,28 @@
   "es": "SERET 2026 BELLA",
   "id": null,
   "poster": null,
-  "t": 1795948993
+  "t": 1796295585
  },
  "seret 2026 el anillo": {
   "en": null,
   "es": "SERET 2026 EL ANILLO",
   "id": null,
   "poster": null,
-  "t": 1795948993
+  "t": 1796295585
  },
  "seret 2026 la dama de rosa": {
   "en": null,
   "es": "SERET 2026 LA DAMA DE ROSA",
   "id": null,
   "poster": null,
-  "t": 1795948993
+  "t": 1796295585
  },
  "seret 2026 nandauri": {
   "en": null,
   "es": "SERET 2026 NANDAURI",
   "id": null,
   "poster": null,
-  "t": 1795948992
+  "t": 1796295586
  },
  "seret 2026 pink lady": {
   "en": null,
@@ -447,7 +447,7 @@
   "es": "SERET 2026 UNA CARTA PARA DAVID",
   "id": null,
   "poster": null,
-  "t": 1795948992
+  "t": 1796295586
  },
  "shaun, el cordero: el monstruo de mossy bottom": {
   "detalles": {
@@ -501,6 +501,13 @@
   "id": 1283515,
   "poster": "https://image.tmdb.org/t/p/w780/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
   "t": 1795056442
+ },
+ "wildwood: el bosque salvaje": {
+  "en": "Wildwood",
+  "es": "WILDWOOD: EL BOSQUE SALVAJE",
+  "id": 791523,
+  "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+  "t": 1796295587
  },
  "yo soy rocky": {
   "detalles": {
