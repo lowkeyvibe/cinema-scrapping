@@ -93,7 +93,7 @@
   "es": "DUNA (2021)",
   "id": null,
   "poster": null,
-  "t": 1796123511
+  "t": 1796400156
  },
  "duna: parte dos": {
   "detalles": {
@@ -113,7 +113,7 @@
   "es": "DUNA: PARTE DOS (2024)",
   "id": null,
   "poster": null,
-  "t": 1796123511
+  "t": 1796400155
  },
  "duna: parte tres": {
   "detalles": {
@@ -141,6 +141,13 @@
   "id": 1263337,
   "poster": "https://image.tmdb.org/t/p/w780/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
   "t": 1795669989
+ },
+ "el despertar del diablo 2 (1987)": {
+  "en": null,
+  "es": "EL DESPERTAR DEL DIABLO 2 (1987)",
+  "id": null,
+  "poster": null,
+  "t": 1796400154
  },
  "el gato con sombrero": {
   "en": "The Cat in the Hat",
@@ -181,7 +188,7 @@
   "detalles": {
    "duracion": 96,
    "fondo": null,
-   "t": 1796295587,
+   "t": 1796400156,
    "trailer": null
   },
   "en": "Twinned",
@@ -258,6 +265,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
   "t": 1795822640
  },
+ "la última entrega": {
+  "en": "The Final Delivery",
+  "es": "LA ÚLTIMA ENTREGA",
+  "id": 1609583,
+  "poster": "https://image.tmdb.org/t/p/w780/pGMOTN5bGEgbXDKYjnGsCngyl5x.jpg",
+  "t": 1796400155
+ },
  "las nuevas desventuras de cliff booth": {
   "detalles": {
    "duracion": 141,
@@ -319,11 +333,17 @@
   "t": 1795581040
  },
  "one piece: doble aventura": {
-  "en": null,
+  "detalles": {
+   "duracion": 124,
+   "fondo": null,
+   "t": 1796400156,
+   "trailer": null
+  },
+  "en": "One Piece: Doble Aventura",
   "es": "ONE PIECE: DOBLE AVENTURA",
-  "id": null,
+  "id": 1858632,
   "poster": null,
-  "t": 1796123511
+  "t": 1796400155
  },
  "perfume": {
   "en": "Perfume",
@@ -357,6 +377,13 @@
   "id": 656908,
   "poster": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
   "t": 1795215942
+ },
+ "realmente amor (2003)": {
+  "en": null,
+  "es": "REALMENTE AMOR (2003)",
+  "id": null,
+  "poster": null,
+  "t": 1796400155
  },
  "recen por mí: la historia de francisco": {
   "en": "Pray for me: Pope Francis' story",
@@ -508,6 +535,13 @@
   "id": 791523,
   "poster": "https://image.tmdb.org/t/p/w780/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
   "t": 1796295587
+ },
+ "yendo": {
+  "en": "Yendo Contra el Viento",
+  "es": "YENDO",
+  "id": 1821411,
+  "poster": null,
+  "t": 1796400155
  },
  "yo soy rocky": {
   "detalles": {
