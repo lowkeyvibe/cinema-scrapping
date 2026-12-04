@@ -378,16 +378,6 @@
    "show": "87775A",
    "trasnoche": false
   },
-  "575723": {
-   "cinema": 18,
-   "fecha": "2026-12-03",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:40",
-   "pelicula": "Las nuevas desventuras de Cliff Booth",
-   "pelicula_id": "6323",
-   "show": "87740A",
-   "trasnoche": false
-  },
   "575724": {
    "cinema": 18,
    "fecha": "2026-12-05",
@@ -436,26 +426,6 @@
    "pelicula": "Las nuevas desventuras de Cliff Booth",
    "pelicula_id": "6323",
    "show": "87740A",
-   "trasnoche": false
-  },
-  "575731": {
-   "cinema": 18,
-   "fecha": "2026-12-03",
-   "formato": "IMAX-Subtitulado",
-   "hora": "16:15",
-   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
-   "pelicula_id": "6291",
-   "show": "87722A",
-   "trasnoche": false
-  },
-  "575732": {
-   "cinema": 18,
-   "fecha": "2026-12-03",
-   "formato": "IMAX-Subtitulado",
-   "hora": "22:35",
-   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
-   "pelicula_id": "6291",
-   "show": "87722A",
    "trasnoche": false
   },
   "575733": {
