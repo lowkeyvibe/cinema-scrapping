@@ -468,26 +468,6 @@
    "show": "87722A",
    "trasnoche": false
   },
-  "575737": {
-   "cinema": 18,
-   "fecha": "2026-12-04",
-   "formato": "IMAX-Subtitulado",
-   "hora": "15:55",
-   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
-   "pelicula_id": "6291",
-   "show": "87722A",
-   "trasnoche": false
-  },
-  "575738": {
-   "cinema": 18,
-   "fecha": "2026-12-04",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:15",
-   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
-   "pelicula_id": "6291",
-   "show": "87722A",
-   "trasnoche": false
-  },
   "575739": {
    "cinema": 18,
    "fecha": "2026-12-06",
@@ -607,9 +587,125 @@
    "pelicula_id": "6079",
    "show": "87491A",
    "trasnoche": false
+  },
+  "576162": {
+   "cinema": 18,
+   "fecha": "2026-12-10",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:40",
+   "pelicula": "La Odisea",
+   "pelicula_id": "5875",
+   "show": "86868A",
+   "trasnoche": false
+  },
+  "576163": {
+   "cinema": 18,
+   "fecha": "2026-12-10",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "576164": {
+   "cinema": 18,
+   "fecha": "2026-12-11",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:40",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "576165": {
+   "cinema": 18,
+   "fecha": "2026-12-11",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "La Odisea",
+   "pelicula_id": "5875",
+   "show": "86868A",
+   "trasnoche": false
+  },
+  "576166": {
+   "cinema": 18,
+   "fecha": "2026-12-12",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:40",
+   "pelicula": "La Odisea",
+   "pelicula_id": "5875",
+   "show": "86868A",
+   "trasnoche": false
+  },
+  "576167": {
+   "cinema": 18,
+   "fecha": "2026-12-12",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Duna (2021)",
+   "pelicula_id": "6362",
+   "show": "87772A",
+   "trasnoche": false
+  },
+  "576168": {
+   "cinema": 18,
+   "fecha": "2026-12-13",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:20",
+   "pelicula": "Duna: parte dos (2024)",
+   "pelicula_id": "6363",
+   "show": "87775A",
+   "trasnoche": false
+  },
+  "576169": {
+   "cinema": 18,
+   "fecha": "2026-12-13",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "576170": {
+   "cinema": 18,
+   "fecha": "2026-12-14",
+   "formato": "IMAX-Subtitulado",
+   "hora": "15:20",
+   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
+   "pelicula_id": "6291",
+   "show": "87722A",
+   "trasnoche": false
+  },
+  "576171": {
+   "cinema": 18,
+   "fecha": "2026-12-14",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:10",
+   "pelicula": "Duna (2021)",
+   "pelicula_id": "6362",
+   "show": "87772A",
+   "trasnoche": false
+  },
+  "576172": {
+   "cinema": 18,
+   "fecha": "2026-12-14",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Duna: parte dos (2024)",
+   "pelicula_id": "6363",
+   "show": "87775A",
+   "trasnoche": false
   }
  },
  "peliculas": {
+  "5875": {
+   "estado": "En cartelera",
+   "poster": "https://static.voyalcine.net/Uploads/i5875.jpg",
+   "titulo": "La Odisea",
+   "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250"
+  },
   "6079": {
    "estado": "Preventa",
    "poster": "https://static.voyalcine.net/Uploads/i6079b.jpg",

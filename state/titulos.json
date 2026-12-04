@@ -33,6 +33,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/uYTQGXobST0zbqoBXmGBsuezb8h.jpg",
   "t": 1795669988
  },
+ "bts world tour 'arirang' in jakarta": {
+  "en": "BTS WORLD TOUR 'ARIRANG' In Jakarta",
+  "es": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA",
+  "id": 1820088,
+  "poster": "https://image.tmdb.org/t/p/w780/gEMCs6RPDJFSAFkc9JXxhaL0AGV.jpg",
+  "t": 1796425653
+ },
  "bts world tour 'arirang' in kaohsiung": {
   "en": "BTS World Tour 'Arirang' in Kaohsiung: Live Viewing",
   "es": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG",
@@ -170,12 +177,26 @@
   "poster": "https://image.tmdb.org/t/p/w780/5hLiXAqZ3xTHExOIsxYANIswBjZ.jpg",
   "t": 1795056443
  },
+ "el ángel guardián": {
+  "en": "Ghost Soldier",
+  "es": "EL ÁNGEL GUARDIÁN",
+  "id": 1562642,
+  "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+  "t": 1796425653
+ },
  "godzilla minus zero": {
   "en": "Godzilla Minus Zero",
   "es": "Godzilla Minus Zero",
   "id": 1381071,
   "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
   "t": 1795037824
+ },
+ "godzilla minus zero / minus color": {
+  "en": "Godzilla Minus Zero",
+  "es": "GODZILLA MINUS ZERO / MINUS COLOR",
+  "id": 1381071,
+  "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+  "t": 1796425653
  },
  "hechizo: bienvenidos a hexe": {
   "en": "Hexed",
@@ -203,6 +224,13 @@
   "id": 259233,
   "poster": "https://image.tmdb.org/t/p/w780/d9AWoR6Goi1ZQH9K8EZy8VDi0zF.jpg",
   "t": 1795056443
+ },
+ "jumanji: en el mundo real": {
+  "en": "Jumanji: Open World",
+  "es": "JUMANJI: EN EL MUNDO REAL",
+  "id": 1260649,
+  "poster": "https://image.tmdb.org/t/p/w780/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+  "t": 1796425653
  },
  "la asistente de la morgue": {
   "en": "The Mortuary Assistant",
@@ -244,6 +272,19 @@
   "id": 1400336,
   "poster": "https://image.tmdb.org/t/p/w780/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
   "t": 1795056442
+ },
+ "la odisea": {
+  "detalles": {
+   "duracion": 173,
+   "fondo": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+   "t": 1796425649,
+   "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+  },
+  "en": "The Odyssey",
+  "es": "La Odisea",
+  "id": 1368337,
+  "poster": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+  "t": 1796425649
  },
  "la pequeña hermana": {
   "en": "Mirai",
@@ -405,6 +446,13 @@
   "id": null,
   "poster": null,
   "t": 1795056444
+ },
+ "sanguine": {
+  "en": "Species",
+  "es": "SANGUINE",
+  "id": 1468846,
+  "poster": "https://image.tmdb.org/t/p/w780/oNz8p0nEFzt4KxDF2x9KUpwDjZ.jpg",
+  "t": 1796425653
  },
  "sensatez y sentimiento": {
   "en": "Sense and Sensibility",
