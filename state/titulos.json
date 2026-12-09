@@ -178,6 +178,12 @@
   "t": 1795056443
  },
  "el ángel guardián": {
+  "detalles": {
+   "duracion": 90,
+   "fondo": "https://image.tmdb.org/t/p/w1280/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+   "t": 1796790080,
+   "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
+  },
   "en": "Ghost Soldier",
   "es": "EL ÁNGEL GUARDIÁN",
   "id": 1562642,
@@ -192,6 +198,12 @@
   "t": 1795037824
  },
  "godzilla minus zero / minus color": {
+  "detalles": {
+   "duracion": 135,
+   "fondo": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+   "t": 1796790080,
+   "trailer": "https://www.youtube.com/watch?v=XbWoyfA44qA"
+  },
   "en": "Godzilla Minus Zero",
   "es": "GODZILLA MINUS ZERO / MINUS COLOR",
   "id": 1381071,
@@ -307,6 +319,12 @@
   "t": 1795822640
  },
  "la última entrega": {
+  "detalles": {
+   "duracion": 83,
+   "fondo": null,
+   "t": 1796790080,
+   "trailer": null
+  },
   "en": "The Final Delivery",
   "es": "LA ÚLTIMA ENTREGA",
   "id": 1609583,
