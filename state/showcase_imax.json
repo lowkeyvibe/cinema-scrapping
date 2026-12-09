@@ -567,6 +567,196 @@
    "pelicula_id": "6363",
    "show": "87775A",
    "trasnoche": false
+  },
+  "576618": {
+   "cinema": 18,
+   "fecha": "2026-12-25",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:10",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576619": {
+   "cinema": 18,
+   "fecha": "2026-12-25",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:20",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576620": {
+   "cinema": 18,
+   "fecha": "2026-12-26",
+   "formato": "IMAX-Subtitulado",
+   "hora": "12:45",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576621": {
+   "cinema": 18,
+   "fecha": "2026-12-26",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:10",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576622": {
+   "cinema": 18,
+   "fecha": "2026-12-26",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:25",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576623": {
+   "cinema": 18,
+   "fecha": "2026-12-26",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576624": {
+   "cinema": 18,
+   "fecha": "2026-12-27",
+   "formato": "IMAX-Subtitulado",
+   "hora": "12:45",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576625": {
+   "cinema": 18,
+   "fecha": "2026-12-27",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:10",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576626": {
+   "cinema": 18,
+   "fecha": "2026-12-27",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:25",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576627": {
+   "cinema": 18,
+   "fecha": "2026-12-27",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576629": {
+   "cinema": 18,
+   "fecha": "2026-12-28",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:10",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576630": {
+   "cinema": 18,
+   "fecha": "2026-12-28",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:25",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576631": {
+   "cinema": 18,
+   "fecha": "2026-12-28",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576633": {
+   "cinema": 18,
+   "fecha": "2026-12-29",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:10",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576634": {
+   "cinema": 18,
+   "fecha": "2026-12-29",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:25",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576635": {
+   "cinema": 18,
+   "fecha": "2026-12-29",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576637": {
+   "cinema": 18,
+   "fecha": "2026-12-30",
+   "formato": "IMAX-Subtitulado",
+   "hora": "16:10",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576638": {
+   "cinema": 18,
+   "fecha": "2026-12-30",
+   "formato": "IMAX-Subtitulado",
+   "hora": "19:25",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
+  },
+  "576639": {
+   "cinema": 18,
+   "fecha": "2026-12-30",
+   "formato": "IMAX-Subtitulado",
+   "hora": "22:35",
+   "pelicula": "Duna: parte tres",
+   "pelicula_id": "6079",
+   "show": "87491A",
+   "trasnoche": false
   }
  },
  "peliculas": {
