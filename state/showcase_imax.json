@@ -338,16 +338,6 @@
    "show": "87491A",
    "trasnoche": false
   },
-  "575701": {
-   "cinema": 18,
-   "fecha": "2026-12-10",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:10",
-   "pelicula": "Duna (2021)",
-   "pelicula_id": "6362",
-   "show": "87772A",
-   "trasnoche": false
-  },
   "575702": {
    "cinema": 18,
    "fecha": "2026-12-11",
@@ -436,16 +426,6 @@
    "pelicula": "Duna: parte tres",
    "pelicula_id": "6079",
    "show": "87491A",
-   "trasnoche": false
-  },
-  "576162": {
-   "cinema": 18,
-   "fecha": "2026-12-10",
-   "formato": "IMAX-Subtitulado",
-   "hora": "15:40",
-   "pelicula": "La Odisea",
-   "pelicula_id": "5875",
-   "show": "86868A",
    "trasnoche": false
   },
   "576163": {
