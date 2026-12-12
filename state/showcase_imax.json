@@ -338,16 +338,6 @@
    "show": "87491A",
    "trasnoche": false
   },
-  "575703": {
-   "cinema": 18,
-   "fecha": "2026-12-12",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:10",
-   "pelicula": "Duna (2021)",
-   "pelicula_id": "6362",
-   "show": "87772A",
-   "trasnoche": false
-  },
   "575704": {
    "cinema": 18,
    "fecha": "2026-12-13",
@@ -416,16 +406,6 @@
    "pelicula": "Duna: parte tres",
    "pelicula_id": "6079",
    "show": "87491A",
-   "trasnoche": false
-  },
-  "576166": {
-   "cinema": 18,
-   "fecha": "2026-12-12",
-   "formato": "IMAX-Subtitulado",
-   "hora": "15:40",
-   "pelicula": "La Odisea",
-   "pelicula_id": "5875",
-   "show": "86868A",
    "trasnoche": false
   },
   "576167": {
@@ -680,12 +660,6 @@
   }
  },
  "peliculas": {
-  "5875": {
-   "estado": "En cartelera",
-   "poster": "https://static.voyalcine.net/Uploads/i5875.jpg",
-   "titulo": "La Odisea",
-   "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250"
-  },
   "6079": {
    "estado": "Preventa",
    "poster": "https://static.voyalcine.net/Uploads/i6079b.jpg",
