@@ -338,16 +338,6 @@
    "show": "87491A",
    "trasnoche": false
   },
-  "575702": {
-   "cinema": 18,
-   "fecha": "2026-12-11",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:00",
-   "pelicula": "Duna: parte dos (2024)",
-   "pelicula_id": "6363",
-   "show": "87775A",
-   "trasnoche": false
-  },
   "575703": {
    "cinema": 18,
    "fecha": "2026-12-12",
@@ -426,26 +416,6 @@
    "pelicula": "Duna: parte tres",
    "pelicula_id": "6079",
    "show": "87491A",
-   "trasnoche": false
-  },
-  "576164": {
-   "cinema": 18,
-   "fecha": "2026-12-11",
-   "formato": "IMAX-Subtitulado",
-   "hora": "15:40",
-   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
-   "pelicula_id": "6291",
-   "show": "87722A",
-   "trasnoche": false
-  },
-  "576165": {
-   "cinema": 18,
-   "fecha": "2026-12-11",
-   "formato": "IMAX-Subtitulado",
-   "hora": "22:35",
-   "pelicula": "La Odisea",
-   "pelicula_id": "5875",
-   "show": "86868A",
    "trasnoche": false
   },
   "576166": {
