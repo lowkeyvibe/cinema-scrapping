@@ -398,36 +398,6 @@
    "show": "87491A",
    "trasnoche": false
   },
-  "576170": {
-   "cinema": 18,
-   "fecha": "2026-12-14",
-   "formato": "IMAX-Subtitulado",
-   "hora": "15:20",
-   "pelicula": "Los Juegos del Hambre: amanecer en la cosecha",
-   "pelicula_id": "6291",
-   "show": "87722A",
-   "trasnoche": false
-  },
-  "576171": {
-   "cinema": 18,
-   "fecha": "2026-12-14",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:10",
-   "pelicula": "Duna (2021)",
-   "pelicula_id": "6362",
-   "show": "87772A",
-   "trasnoche": false
-  },
-  "576172": {
-   "cinema": 18,
-   "fecha": "2026-12-14",
-   "formato": "IMAX-Subtitulado",
-   "hora": "22:35",
-   "pelicula": "Duna: parte dos (2024)",
-   "pelicula_id": "6363",
-   "show": "87775A",
-   "trasnoche": false
-  },
   "576618": {
    "cinema": 18,
    "fecha": "2026-12-25",
@@ -625,24 +595,6 @@
    "poster": "https://static.voyalcine.net/Uploads/i6079b.jpg",
    "titulo": "Duna: parte tres",
    "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250"
-  },
-  "6291": {
-   "estado": "En cartelera",
-   "poster": "https://static.voyalcine.net/Uploads/i6291.jpg",
-   "titulo": "Los Juegos del Hambre: amanecer en la cosecha",
-   "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250"
-  },
-  "6362": {
-   "estado": "En cartelera",
-   "poster": "https://static.voyalcine.net/Uploads/i6362.jpg",
-   "titulo": "Duna (2021)",
-   "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250"
-  },
-  "6363": {
-   "estado": "En cartelera",
-   "poster": "https://static.voyalcine.net/Uploads/i6362.jpg",
-   "titulo": "Duna: parte dos (2024)",
-   "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250"
   }
  },
  "precios": {
