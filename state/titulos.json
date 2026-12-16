@@ -484,7 +484,7 @@
   "es": "SERET 2026 A BURNING MAN",
   "id": null,
   "poster": null,
-  "t": 1797156397
+  "t": 1797440763
  },
  "seret 2026 a letter to david sub": {
   "en": null,
@@ -498,28 +498,28 @@
   "es": "SERET 2026 BELLA",
   "id": null,
   "poster": null,
-  "t": 1797156397
+  "t": 1797440764
  },
  "seret 2026 el anillo": {
   "en": null,
   "es": "SERET 2026 EL ANILLO",
   "id": null,
   "poster": null,
-  "t": 1797156396
+  "t": 1797440765
  },
  "seret 2026 la dama de rosa": {
   "en": null,
   "es": "SERET 2026 LA DAMA DE ROSA",
   "id": null,
   "poster": null,
-  "t": 1797156397
+  "t": 1797440765
  },
  "seret 2026 nandauri": {
   "en": null,
   "es": "SERET 2026 NANDAURI",
   "id": null,
   "poster": null,
-  "t": 1797156397
+  "t": 1797440763
  },
  "seret 2026 pink lady": {
   "en": null,
@@ -540,7 +540,7 @@
   "es": "SERET 2026 UNA CARTA PARA DAVID",
   "id": null,
   "poster": null,
-  "t": 1797156396
+  "t": 1797440764
  },
  "shaun, el cordero: el monstruo de mossy bottom": {
   "detalles": {
@@ -587,6 +587,13 @@
   "id": 1437696,
   "poster": "https://image.tmdb.org/t/p/w780/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
   "t": 1795056442
+ },
+ "tigre de papel": {
+  "en": "Paper Tiger",
+  "es": "TIGRE DE PAPEL",
+  "id": 1381273,
+  "poster": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+  "t": 1797440762
  },
  "verity: la sombra de un engaño": {
   "en": "Verity",
