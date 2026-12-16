@@ -48,36 +48,6 @@
   }
  },
  "funciones": {
-  "575057": {
-   "cinema": 18,
-   "fecha": "2026-12-15",
-   "formato": "IMAX-Subtitulado",
-   "hora": "16:10",
-   "pelicula": "Duna: parte tres",
-   "pelicula_id": "6079",
-   "show": "87491A",
-   "trasnoche": false
-  },
-  "575058": {
-   "cinema": 18,
-   "fecha": "2026-12-15",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:25",
-   "pelicula": "Duna: parte tres",
-   "pelicula_id": "6079",
-   "show": "87491A",
-   "trasnoche": false
-  },
-  "575059": {
-   "cinema": 18,
-   "fecha": "2026-12-15",
-   "formato": "IMAX-Subtitulado",
-   "hora": "22:35",
-   "pelicula": "Duna: parte tres",
-   "pelicula_id": "6079",
-   "show": "87491A",
-   "trasnoche": false
-  },
   "575060": {
    "cinema": 18,
    "fecha": "2026-12-16",
@@ -303,16 +273,6 @@
    "fecha": "2026-12-23",
    "formato": "IMAX-Subtitulado",
    "hora": "22:35",
-   "pelicula": "Duna: parte tres",
-   "pelicula_id": "6079",
-   "show": "87491A",
-   "trasnoche": false
-  },
-  "575084": {
-   "cinema": 18,
-   "fecha": "2026-12-15",
-   "formato": "IMAX-Subtitulado",
-   "hora": "13:00",
    "pelicula": "Duna: parte tres",
    "pelicula_id": "6079",
    "show": "87491A",
@@ -609,11 +569,11 @@
    "titulo": "Bonda",
    "vigencia": "Vigencia: Desde 01-01-2026 Hasta 31-12-2026"
   },
-  "Shell BOX | IMAX: 2x1 en entradas, todos los días": {
+  "MAS Showcase | Showcase IMAX 2x1": {
    "cines": "Cines habilitados: Imax",
-   "imagen": "https://www.todoshowcase.com/images/promociones/0000000194.jpg",
-   "promo": "IMAX: 2x1 en entradas, todos los días",
-   "titulo": "Shell BOX",
+   "imagen": "https://www.todoshowcase.com/images/promociones/0000000197.jpg",
+   "promo": "Showcase IMAX 2x1",
+   "titulo": "MAS Showcase",
    "vigencia": "Vigencia: Desde 01-01-2026 Hasta 31-12-2026"
   }
  },
