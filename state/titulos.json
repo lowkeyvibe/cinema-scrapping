@@ -238,6 +238,12 @@
   "t": 1795056443
  },
  "jumanji: en el mundo real": {
+  "detalles": {
+   "duracion": 121,
+   "fondo": "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+   "t": 1797502182,
+   "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE"
+  },
   "en": "Jumanji: Open World",
   "es": "JUMANJI: EN EL MUNDO REAL",
   "id": 1260649,
