@@ -1,4 +1,11 @@
 {
+ "angry bird 3": {
+  "en": null,
+  "es": "ANGRY BIRD 3",
+  "id": null,
+  "poster": null,
+  "t": 1797540156
+ },
  "aniquilación": {
   "en": "Onslaught",
   "es": "ANIQUILACIÓN",
@@ -67,6 +74,13 @@
   "id": 1400940,
   "poster": "https://image.tmdb.org/t/p/w780/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
   "t": 1795669989
+ },
+ "cobarde": {
+  "en": "La culpa del cobarde",
+  "es": "COBARDE",
+  "id": 1688034,
+  "poster": "https://image.tmdb.org/t/p/w780/i0syGJ4HUh8yvulfKeaywxdoy6M.jpg",
+  "t": 1797540156
  },
  "cómo robar un banco": {
   "en": "How to Rob a Bank",
@@ -162,6 +176,13 @@
   "id": 1117898,
   "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
   "t": 1795618224
+ },
+ "el hombre de mis fantasías": {
+  "en": "Wicker",
+  "es": "EL HOMBRE DE MIS FANTASÍAS",
+  "id": 1195803,
+  "poster": "https://image.tmdb.org/t/p/w780/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+  "t": 1797540156
  },
  "el héroe de berlín": {
   "en": "Race",
