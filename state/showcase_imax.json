@@ -48,16 +48,6 @@
   }
  },
  "funciones": {
-  "575062": {
-   "cinema": 18,
-   "fecha": "2026-12-16",
-   "formato": "IMAX-Subtitulado",
-   "hora": "22:35",
-   "pelicula": "Duna: parte tres",
-   "pelicula_id": "6079",
-   "show": "87491A",
-   "trasnoche": false
-  },
   "575063": {
    "cinema": 18,
    "fecha": "2026-12-17",
@@ -521,7 +511,7 @@
  },
  "peliculas": {
   "6079": {
-   "estado": "Preventa",
+   "estado": "En cartelera",
    "poster": "https://static.voyalcine.net/Uploads/i6079b.jpg",
    "titulo": "Duna: parte tres",
    "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250"
