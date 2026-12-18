@@ -6,12 +6,26 @@
   "poster": null,
   "t": 1797540156
  },
+ "angry birds 3": {
+  "en": "The Angry Birds Movie 3",
+  "es": "ANGRY BIRDS 3",
+  "id": 1300926,
+  "poster": "https://image.tmdb.org/t/p/w780/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+  "t": 1797623701
+ },
  "aniquilación": {
   "en": "Onslaught",
   "es": "ANIQUILACIÓN",
   "id": 1284046,
   "poster": "https://image.tmdb.org/t/p/w780/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
   "t": 1795056443
+ },
+ "artificial": {
+  "en": "Artificial",
+  "es": "ARTIFICIAL",
+  "id": 1492198,
+  "poster": "https://image.tmdb.org/t/p/w780/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+  "t": 1797623701
  },
  "avengers: doomsday": {
   "detalles": {
@@ -25,6 +39,13 @@
   "id": 1003596,
   "poster": "https://image.tmdb.org/t/p/w780/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
   "t": 1795037827
+ },
+ "beekeeper 2: sin piedad": {
+  "en": "The Beekeeper 2",
+  "es": "BEEKEEPER 2: SIN PIEDAD",
+  "id": 1440769,
+  "poster": "https://image.tmdb.org/t/p/w780/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+  "t": 1797623700
  },
  "bichos de mar": {
   "en": "Tall Tales",
@@ -177,6 +198,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
   "t": 1795618224
  },
+ "el gran debut": {
+  "en": "The Debut",
+  "es": "EL GRAN DEBUT",
+  "id": 1391239,
+  "poster": "https://image.tmdb.org/t/p/w780/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+  "t": 1797623702
+ },
  "el hombre de mis fantasías": {
   "en": "Wicker",
   "es": "EL HOMBRE DE MIS FANTASÍAS",
@@ -198,6 +226,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/5hLiXAqZ3xTHExOIsxYANIswBjZ.jpg",
   "t": 1795056443
  },
+ "el tiempo que nos queda": {
+  "en": "The Time That Remains",
+  "es": "EL TIEMPO QUE NOS QUEDA",
+  "id": 1550223,
+  "poster": "https://image.tmdb.org/t/p/w780/pjtrhgskggN2uD3lF2A9QxHO2Wd.jpg",
+  "t": 1797623701
+ },
  "el ángel guardián": {
   "detalles": {
    "duracion": 90,
@@ -210,6 +245,20 @@
   "id": 1562642,
   "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
   "t": 1796425653
+ },
+ "elsinore": {
+  "en": "Elsinore",
+  "es": "ELSINORE",
+  "id": 1599230,
+  "poster": "https://image.tmdb.org/t/p/w780/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+  "t": 1797623702
+ },
+ "fjord": {
+  "en": "Fjord",
+  "es": "FJORD",
+  "id": 1401459,
+  "poster": "https://image.tmdb.org/t/p/w780/3YeBtM00zpUfCBqcx3ZNNeqdXuE.jpg",
+  "t": 1797623701
  },
  "godzilla minus zero": {
   "en": "Godzilla Minus Zero",
@@ -251,6 +300,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/rb6vAms21OYGIAoE7eEz0s6WXfU.jpg",
   "t": 1795822640
  },
+ "hijos de sangre y hueso": {
+  "en": "Children of Blood and Bone",
+  "es": "HIJOS DE SANGRE Y HUESO",
+  "id": 621304,
+  "poster": "https://image.tmdb.org/t/p/w780/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
+  "t": 1797623700
+ },
  "ju-on: el grito": {
   "en": "Ju-on: The Beginning of the End",
   "es": "JU-ON: EL GRITO",
@@ -271,12 +327,26 @@
   "poster": "https://image.tmdb.org/t/p/w780/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
   "t": 1796425653
  },
+ "karoshi: código de honor": {
+  "en": "Karōshi",
+  "es": "KAROSHI: CÓDIGO DE HONOR",
+  "id": 1340208,
+  "poster": "https://image.tmdb.org/t/p/w780/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
+  "t": 1797623700
+ },
  "la asistente de la morgue": {
   "en": "The Mortuary Assistant",
   "es": "LA ASISTENTE DE LA MORGUE",
   "id": 1470130,
   "poster": "https://image.tmdb.org/t/p/w780/72AoFPC5TY4DfJwXXS9rPwPeReD.jpg",
   "t": 1795085260
+ },
+ "la bola negra": {
+  "en": "La Bola Negra",
+  "es": "LA BOLA NEGRA",
+  "id": 1422041,
+  "poster": "https://image.tmdb.org/t/p/w780/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+  "t": 1797623700
  },
  "la casa": {
   "en": "The House",
@@ -291,6 +361,20 @@
   "id": 1255833,
   "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
   "t": 1795037827
+ },
+ "la era del hielo: mundo de lava": {
+  "en": "Ice Age: Boiling Point",
+  "es": "LA ERA DEL HIELO: MUNDO DE LAVA",
+  "id": 1384758,
+  "poster": "https://image.tmdb.org/t/p/w780/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+  "t": 1797623700
+ },
+ "la la land (2016)": {
+  "en": null,
+  "es": "LA LA LAND (2016)",
+  "id": null,
+  "poster": null,
+  "t": 1797623702
  },
  "la navidad de la familia garcía": {
   "en": "The García Family Christmas",
@@ -405,6 +489,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
   "t": 1795085260
  },
+ "narnia: el sobrino del mago": {
+  "en": "Narnia: The Magician's Nephew",
+  "es": "NARNIA: EL SOBRINO DEL MAGO",
+  "id": 1147572,
+  "poster": "https://image.tmdb.org/t/p/w780/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+  "t": 1797623700
+ },
  "nmixx 1st world tour episode 1: zero frontier": {
   "detalles": {
    "duracion": 210,
@@ -417,6 +508,13 @@
   "id": 1824086,
   "poster": "https://image.tmdb.org/t/p/w780/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
   "t": 1795581040
+ },
+ "nunca olvides que te quiero": {
+  "en": "Remain",
+  "es": "NUNCA OLVIDES QUE TE QUIERO",
+  "id": 1425859,
+  "poster": "https://image.tmdb.org/t/p/w780/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+  "t": 1797623702
  },
  "one piece: doble aventura": {
   "detalles": {
@@ -628,6 +726,13 @@
   "id": 1283515,
   "poster": "https://image.tmdb.org/t/p/w780/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
   "t": 1795056442
+ },
+ "werwulf": {
+  "en": "Werwulf",
+  "es": "WERWULF",
+  "id": 1421903,
+  "poster": "https://image.tmdb.org/t/p/w780/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+  "t": 1797623701
  },
  "wildwood: el bosque salvaje": {
   "en": "Wildwood",
