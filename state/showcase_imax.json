@@ -48,16 +48,6 @@
   }
  },
  "funciones": {
-  "575070": {
-   "cinema": 18,
-   "fecha": "2026-12-19",
-   "formato": "IMAX-Subtitulado",
-   "hora": "19:25",
-   "pelicula": "Duna: parte tres",
-   "pelicula_id": "6079",
-   "show": "87491A",
-   "trasnoche": false
-  },
   "575071": {
    "cinema": 18,
    "fecha": "2026-12-19",
