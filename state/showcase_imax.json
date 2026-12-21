@@ -2,10 +2,10 @@
  "_fallas": {
   "banners": 0,
   "candy": 0,
-  "funciones": 1,
-  "peliculas": 1,
-  "precios": 1,
-  "promos": 1,
+  "funciones": 2,
+  "peliculas": 2,
+  "precios": 2,
+  "promos": 2,
   "sorteos": 0
  },
  "banners": {
@@ -43,6 +43,9 @@
   }
  },
  "candy": {
+  "https://mas.todoshowcase.com/archivos/lateral2x1v1/mas-showcase-2x1.webp": {
+   "imagen": "https://mas.todoshowcase.com/archivos/lateral2x1v1/mas-showcase-2x1.webp"
+  },
   "https://www.todoshowcase.com/static/img/logo-imax.svg": {
    "imagen": "https://www.todoshowcase.com/static/img/logo-imax.svg"
   },
