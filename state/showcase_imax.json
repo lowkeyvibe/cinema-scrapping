@@ -2,10 +2,10 @@
  "_fallas": {
   "banners": 0,
   "candy": 0,
-  "funciones": 0,
-  "peliculas": 0,
-  "precios": 0,
-  "promos": 0,
+  "funciones": 1,
+  "peliculas": 1,
+  "precios": 1,
+  "promos": 1,
   "sorteos": 0
  },
  "banners": {
@@ -43,8 +43,14 @@
   }
  },
  "candy": {
-  "https://www.todoshowcase.com/themes/default/images/img-candy.jpg": {
-   "imagen": "https://www.todoshowcase.com/themes/default/images/img-candy.jpg"
+  "https://www.todoshowcase.com/static/img/logo-imax.svg": {
+   "imagen": "https://www.todoshowcase.com/static/img/logo-imax.svg"
+  },
+  "https://www.todoshowcase.com/static/img/logo-showcase.svg": {
+   "imagen": "https://www.todoshowcase.com/static/img/logo-showcase.svg"
+  },
+  "https://www.todoshowcase.com/static/img/secciones/candy.webp": {
+   "imagen": "https://www.todoshowcase.com/static/img/secciones/candy.webp"
   }
  },
  "funciones": {
