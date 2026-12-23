@@ -177,6 +177,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
   "t": 1795194852
  },
+ "el caso de thomas crown": {
+  "en": "The Thomas Crown Affair",
+  "es": "EL CASO DE THOMAS CROWN",
+  "id": 615121,
+  "poster": "https://image.tmdb.org/t/p/w780/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+  "t": 1798061223
+ },
  "el corazón de la bestia": {
   "en": "Heart of the Beast",
   "es": "EL CORAZÓN DE LA BESTIA",
@@ -190,6 +197,13 @@
   "id": null,
   "poster": null,
   "t": 1797212912
+ },
+ "el exorcista: mártires": {
+  "en": "The Exorcist: Martyrs",
+  "es": "EL EXORCISTA: MÁRTIRES",
+  "id": 1297467,
+  "poster": "https://image.tmdb.org/t/p/w780/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+  "t": 1798061223
  },
  "el gato con sombrero": {
   "en": "The Cat in the Hat",
@@ -218,6 +232,13 @@
   "id": 323677,
   "poster": "https://image.tmdb.org/t/p/w780/ubbNizkhjEYw06XB7b0YMgsHXG1.jpg",
   "t": 1795215942
+ },
+ "el nacimiento de cristo": {
+  "en": "Zero A.D.: The Birth of Christ",
+  "es": "EL NACIMIENTO DE CRISTO",
+  "id": 1408207,
+  "poster": "https://image.tmdb.org/t/p/w780/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+  "t": 1798061223
  },
  "el ser querido": {
   "en": "The Beloved",
@@ -267,6 +288,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/3YeBtM00zpUfCBqcx3ZNNeqdXuE.jpg",
   "t": 1797623701
  },
+ "gatto": {
+  "en": "Gatto",
+  "es": "GATTO",
+  "id": 1497464,
+  "poster": "https://image.tmdb.org/t/p/w780/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
+  "t": 1798061223
+ },
  "godzilla minus zero": {
   "en": "Godzilla Minus Zero",
   "es": "Godzilla Minus Zero",
@@ -286,6 +314,13 @@
   "id": 1381071,
   "poster": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
   "t": 1796425653
+ },
+ "godzilla x kong: supernova": {
+  "en": "Godzilla x Kong: Supernova",
+  "es": "GODZILLA X KONG: SUPERNOVA",
+  "id": 1288438,
+  "poster": "https://image.tmdb.org/t/p/w780/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+  "t": 1798061224
  },
  "hechizo: bienvenidos a hexe": {
   "en": "Hexed",
@@ -726,6 +761,13 @@
   "id": 969681,
   "poster": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
   "t": 1795669989
+ },
+ "the chosen: la crucifixión": {
+  "en": null,
+  "es": "THE CHOSEN: LA CRUCIFIXIÓN",
+  "id": null,
+  "poster": null,
+  "t": 1798061224
  },
  "tierra de mi padre": {
   "en": "Fatherland",
