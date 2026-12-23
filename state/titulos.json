@@ -219,6 +219,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/ubbNizkhjEYw06XB7b0YMgsHXG1.jpg",
   "t": 1795215942
  },
+ "el ser querido": {
+  "en": "The Beloved",
+  "es": "EL SER QUERIDO",
+  "id": 1074074,
+  "poster": "https://image.tmdb.org/t/p/w780/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
+  "t": 1798043407
+ },
  "el sonido al caer": {
   "en": "Sound of Falling",
   "es": "EL SONIDO AL CAER",
@@ -429,6 +436,13 @@
   "poster": "https://image.tmdb.org/t/p/w780/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
   "t": 1795822640
  },
+ "la última copa": {
+  "en": null,
+  "es": "LA ÚLTIMA COPA",
+  "id": null,
+  "poster": null,
+  "t": 1798043407
+ },
  "la última entrega": {
   "detalles": {
    "duracion": 83,
@@ -535,6 +549,13 @@
   "id": 1809658,
   "poster": "https://image.tmdb.org/t/p/w780/t7flYSsrk9EbulxCX8MbduNGqXK.jpg",
   "t": 1795056443
+ },
+ "popeye el asesino": {
+  "en": "Popeye the Slayer Man",
+  "es": "POPEYE EL ASESINO",
+  "id": 1388366,
+  "poster": "https://image.tmdb.org/t/p/w780/nVwu3mN7hr1yF467pGct3yQFM41.jpg",
+  "t": 1798043407
  },
  "puedes verlo todo": {
   "detalles": {

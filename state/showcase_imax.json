@@ -2,10 +2,10 @@
  "_fallas": {
   "banners": 0,
   "candy": 0,
-  "funciones": 9,
-  "peliculas": 9,
-  "precios": 9,
-  "promos": 9,
+  "funciones": 10,
+  "peliculas": 10,
+  "precios": 10,
+  "promos": 10,
   "sorteos": 0
  },
  "banners": {
@@ -43,17 +43,56 @@
   }
  },
  "candy": {
+  "https://mas.todoshowcase.com/archivos/B4cEJOlSMnxS0a9x/0000002155.webp": {
+   "imagen": "https://mas.todoshowcase.com/archivos/B4cEJOlSMnxS0a9x/0000002155.webp"
+  },
+  "https://mas.todoshowcase.com/archivos/MPAl9FN-bursYiG5/0000002167.webp": {
+   "imagen": "https://mas.todoshowcase.com/archivos/MPAl9FN-bursYiG5/0000002167.webp"
+  },
+  "https://mas.todoshowcase.com/archivos/_MtRpBHHcuoC68ns/0000002166.webp": {
+   "imagen": "https://mas.todoshowcase.com/archivos/_MtRpBHHcuoC68ns/0000002166.webp"
+  },
   "https://mas.todoshowcase.com/archivos/lateral2x1v1/mas-showcase-2x1.webp": {
    "imagen": "https://mas.todoshowcase.com/archivos/lateral2x1v1/mas-showcase-2x1.webp"
+  },
+  "https://mas.todoshowcase.com/archivos/pEkuoz3SPWeN4OAo/0000002165.webp": {
+   "imagen": "https://mas.todoshowcase.com/archivos/pEkuoz3SPWeN4OAo/0000002165.webp"
+  },
+  "https://mas.todoshowcase.com/archivos/xYYK1o6e4ONlCa3h/0000002141.webp": {
+   "imagen": "https://mas.todoshowcase.com/archivos/xYYK1o6e4ONlCa3h/0000002141.webp"
+  },
+  "https://static.voyalcine.net/Uploads/i6079.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6079.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6137.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6137.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6275.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6275.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6291.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6291.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6325.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6325.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6326.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6326.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6341.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6341.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6347.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6347.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6420.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6420.jpg"
   },
   "https://www.todoshowcase.com/static/img/logo-imax.svg": {
    "imagen": "https://www.todoshowcase.com/static/img/logo-imax.svg"
   },
   "https://www.todoshowcase.com/static/img/logo-showcase.svg": {
    "imagen": "https://www.todoshowcase.com/static/img/logo-showcase.svg"
-  },
-  "https://www.todoshowcase.com/static/img/secciones/candy.webp": {
-   "imagen": "https://www.todoshowcase.com/static/img/secciones/candy.webp"
   }
  },
  "funciones": {
