@@ -647,6 +647,12 @@
   "t": 1795056444
  },
  "sanguine": {
+  "detalles": {
+   "duracion": 103,
+   "fondo": "https://image.tmdb.org/t/p/w1280/jySTVXi8UDajVgYh01KavKtY4YJ.jpg",
+   "t": 1798506862,
+   "trailer": null
+  },
   "en": "Species",
   "es": "SANGUINE",
   "id": 1468846,
@@ -665,7 +671,7 @@
   "es": "SERET 2026 A BURNING MAN",
   "id": null,
   "poster": null,
-  "t": 1798242382
+  "t": 1798506862
  },
  "seret 2026 a letter to david sub": {
   "en": null,
@@ -679,28 +685,28 @@
   "es": "SERET 2026 BELLA",
   "id": null,
   "poster": null,
-  "t": 1798242383
+  "t": 1798506861
  },
  "seret 2026 el anillo": {
   "en": null,
   "es": "SERET 2026 EL ANILLO",
   "id": null,
   "poster": null,
-  "t": 1798242383
+  "t": 1798506862
  },
  "seret 2026 la dama de rosa": {
   "en": null,
   "es": "SERET 2026 LA DAMA DE ROSA",
   "id": null,
   "poster": null,
-  "t": 1798242383
+  "t": 1798506862
  },
  "seret 2026 nandauri": {
   "en": null,
   "es": "SERET 2026 NANDAURI",
   "id": null,
   "poster": null,
-  "t": 1798242382
+  "t": 1798506861
  },
  "seret 2026 pink lady": {
   "en": null,
@@ -721,7 +727,7 @@
   "es": "SERET 2026 UNA CARTA PARA DAVID",
   "id": null,
   "poster": null,
-  "t": 1798242382
+  "t": 1798506861
  },
  "shaun, el cordero: el monstruo de mossy bottom": {
   "detalles": {
