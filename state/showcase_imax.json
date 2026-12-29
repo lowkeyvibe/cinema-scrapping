@@ -2,10 +2,10 @@
  "_fallas": {
   "banners": 0,
   "candy": 0,
-  "funciones": 33,
-  "peliculas": 33,
-  "precios": 33,
-  "promos": 33,
+  "funciones": 34,
+  "peliculas": 34,
+  "precios": 34,
+  "promos": 34,
   "sorteos": 0
  },
  "banners": {
@@ -88,8 +88,14 @@
   "https://static.voyalcine.net/Uploads/i6420.jpg": {
    "imagen": "https://static.voyalcine.net/Uploads/i6420.jpg"
   },
+  "https://static.voyalcine.net/Uploads/i6427.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6427.jpg"
+  },
   "https://static.voyalcine.net/Uploads/i6428.jpg": {
    "imagen": "https://static.voyalcine.net/Uploads/i6428.jpg"
+  },
+  "https://static.voyalcine.net/Uploads/i6429.jpg": {
+   "imagen": "https://static.voyalcine.net/Uploads/i6429.jpg"
   },
   "https://www.todoshowcase.com/static/img/logo-imax.svg": {
    "imagen": "https://www.todoshowcase.com/static/img/logo-imax.svg"
