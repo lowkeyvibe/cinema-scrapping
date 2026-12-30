@@ -2,10 +2,10 @@
  "_fallas": {
   "banners": 0,
   "candy": 0,
-  "funciones": 37,
-  "peliculas": 37,
-  "precios": 37,
-  "promos": 37,
+  "funciones": 38,
+  "peliculas": 38,
+  "precios": 38,
+  "promos": 38,
   "sorteos": 0
  },
  "banners": {
@@ -43,9 +43,6 @@
   }
  },
  "candy": {
-  "https://mas.todoshowcase.com/archivos/6jFFkC-vqg261qYo/0000002132.webp": {
-   "imagen": "https://mas.todoshowcase.com/archivos/6jFFkC-vqg261qYo/0000002132.webp"
-  },
   "https://mas.todoshowcase.com/archivos/B4cEJOlSMnxS0a9x/0000002155.webp": {
    "imagen": "https://mas.todoshowcase.com/archivos/B4cEJOlSMnxS0a9x/0000002155.webp"
   },
@@ -60,6 +57,9 @@
   },
   "https://mas.todoshowcase.com/archivos/pEkuoz3SPWeN4OAo/0000002165.webp": {
    "imagen": "https://mas.todoshowcase.com/archivos/pEkuoz3SPWeN4OAo/0000002165.webp"
+  },
+  "https://mas.todoshowcase.com/archivos/xYYK1o6e4ONlCa3h/0000002141.webp": {
+   "imagen": "https://mas.todoshowcase.com/archivos/xYYK1o6e4ONlCa3h/0000002141.webp"
   },
   "https://static.voyalcine.net/Uploads/i6079.jpg": {
    "imagen": "https://static.voyalcine.net/Uploads/i6079.jpg"
